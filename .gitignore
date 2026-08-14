@@ -1,0 +1,17 @@
+# WorkBuddy 项目内部数据（非源码，不入库）
+.workbuddy/
+
+# 操作系统垃圾文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 编辑器 / IDE
+.idea/
+.vscode/
+*.swp
+
+# 依赖（如有）
+node_modules/
+__pycache__/
+*.pyc
